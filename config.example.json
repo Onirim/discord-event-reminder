@@ -1,0 +1,15 @@
+{
+  "reminders": [
+    {
+      "name": "rappel-hebdomadaire",
+      "enabled": true,
+      "guildId": "123456789012345678",
+      "channelId": "123456789012345678",
+      "cron": "0 9 * * 1",
+      "timezone": "Europe/Paris",
+      "horizonDays": 7,
+      "recurringEvents": "include",
+      "postWhenEmpty": false
+    }
+  ]
+}
